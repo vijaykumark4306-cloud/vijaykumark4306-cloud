@@ -12,7 +12,7 @@
 
 ## 👨💻 About Me
 
-- 🎓 Computer Science Student
+- 🎓 Master of Computer Applications Student
 - 🔐 Interested in Cybersecurity
 - 🐍 Learning Python and Java
 - 🗄️ Exploring MongoDB and Django
